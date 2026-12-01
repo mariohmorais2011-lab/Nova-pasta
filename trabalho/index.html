@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cadastro de Alunos</title>
+</head>
+
+<body>
+
+<script>
+
+document.body.style.backgroundColor = "lightblue";
+document.body.style.fontFamily = "Arial";
+document.body.style.textAlign = "center";
+
+let titulo = document.createElement("h1");
+titulo.innerHTML = "Cadastro de Alunos";
+document.body.appendChild(titulo);
+
+let nome = document.createElement("input");
+nome.placeholder = "Digite seu nome";
+document.body.appendChild(nome);
+
+document.body.appendChild(document.createElement("br"));
+document.body.appendChild(document.createElement("br"));
+
+let idade = document.createElement("input");
+idade.placeholder = "Digite sua idade";
+document.body.appendChild(idade);
+
+document.body.appendChild(document.createElement("br"));
+document.body.appendChild(document.createElement("br"));
+
+let botao = document.createElement("button");
+botao.innerHTML = "Cadastrar";
+document.body.appendChild(botao);
+
+let resultado = document.createElement("p");
+document.body.appendChild(resultado);
+
+botao.onclick = function() {
+
+    if (nome.value == "" || idade.value == "") {
+        resultado.innerHTML = "Preencha todos os campos!";
+    } else {
+        resultado.innerHTML = "Nome: " + nome.value +
+        "<br>Idade: " + idade.value;
+    }
+
+};
+
+</script>
+
+</body>
+</html>
